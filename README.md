@@ -16,7 +16,6 @@ Documentation: https://github.com/explosion/confection
 A lightweight library that offers a configuration system letting you
 conveniently describe arbitrary trees of objects.
 
-
 Current build status
 ====================
 
